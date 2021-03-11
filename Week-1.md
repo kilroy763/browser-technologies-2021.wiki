@@ -14,3 +14,4 @@ Dit ga ik testen op de Formule 1 website. Ik wil hierdoor kijken of een groot be
 ## Javascript volledig uitzetten
 Op de website van de Formule 1 valt het direct op als de Javascript niet geladen wordt. Ten eerste zie je geen afbeeldingen meer, alle afbeeldingen van de artikelen vallen weg maar de titels van de artikelen blijven. Ten tweede valt alle informatie voor de dropdown menu´s weg. Zo zie je bij "Latest" zowel geen text als afbeeldingen meer staan. Het kopje "Drivers" is wel nog gevuld en de informatie over de courreurs is ook nogsteeds aanwezig, alleen zijn hun afbeeldingen low res ipv high res. Ook valt op dat de "Sign in" en "Subscribe" buttons direct wegvallen. Onderop de pagina valt ook direct de driver standings en dergelijke info weg. Tot slot is in de footer nu het logo van de formule 1 op ware grote.
 
+![image formula 1 javascript on off](https://github.com/kilroy763/browser-technologies-2021/blob/master/docs/img/jsaanuit.jpg?raw=true)
